@@ -8,7 +8,7 @@ To setup the Droid Check we need to go through the following steps
 
 ### Project File setup
 The project contains a "project.properties" file, where configurations parameters need to be added. Following entries are required in the file:   
-    android.samples.path <should be the path where sample apks are stored>   
+    `android.samples.path <should be the path where sample apks are stored>   `
 Note: The above path should refer to a directory, which further has the following directory stucture   
        --ANDROID.SAMPLES.PATH   
          --benign   
